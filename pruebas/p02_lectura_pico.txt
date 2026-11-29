@@ -1,0 +1,60 @@
+===== WattControl v3 =====
+Nombre del negocio: Minimercado El Ahorro
+Nombre del responsable: Camilo Botero
+Minimercado El Ahorro | responsable: Camilo Botero | potencia contratada: 7.0 kW
+  Refrigeradores (2.5 kW, critica)
+  Aire acondicionado (3.5 kW, aplazable)
+  Calentador de agua (2.0 kW, aplazable)
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 1
+Hora (0 a 23): 25
+  Valor invalido.
+Hora (0 a 23): 19
+Precio de bolsa (COP/kWh) (1 a 5000): -5
+  Valor invalido.
+Precio de bolsa (COP/kWh) (1 a 5000): abc
+  Valor invalido.
+Precio de bolsa (COP/kWh) (1 a 5000): 500
+Embalses (%) (0 a 100): 150
+  Valor invalido.
+Embalses (%) (0 a 100): 78
+Lectura guardada.
+
+Presione Enter para continuar...
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 2
+Hora 19 | precio 500 | embalses 78 %
+  Refrigeradores        ENCENDER
+  Aire acondicionado    APLAZAR
+  Calentador de agua    APLAZAR
+Hora pico: se aplazan las cargas aplazables
+Potencia encendida: 2.5 kW
+
+Presione Enter para continuar...
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 0
+Hasta luego.

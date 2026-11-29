@@ -1,0 +1,82 @@
+===== WattControl v3 =====
+Nombre del negocio: Minimercado El Ahorro
+Nombre del responsable: Camilo Botero
+Minimercado El Ahorro | responsable: Camilo Botero | potencia contratada: 7.0 kW
+  Refrigeradores (2.5 kW, critica)
+  Aire acondicionado (3.5 kW, aplazable)
+  Calentador de agua (2.0 kW, aplazable)
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 1
+Hora (0 a 23): 12
+Precio de bolsa (COP/kWh) (1 a 5000): 500
+Embalses (%) (0 a 100): 35
+Lectura guardada.
+
+Presione Enter para continuar...
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 5
+ALERTA: embalses al 35 %: riesgo de racionamiento, solo funciona la carga critica
+Mapa de la semana (A = aire, C = calentador, - = solo refrigeradores, x = falla, ! = emergencia)
+         0         1         2   
+         012345678901234567890123
+Lun 21   ------------x-----------
+Mar 22   ------x---x-------!
+Mie 23   -----x---------x--!
+Jue 24   -----------------x!
+Vie 25   ---------x--------!
+Sab 26   ------------------!
+Dom 27   ------------------------
+
+REPORTE SEMANAL - Minimercado El Ahorro (responsable: Camilo Botero)
+    Dia  Con gestor  Sin gestor    Ahorro Ahorro%  Aire acond  Calentador
+ Lun 21       36715      117488     80773   68.8%         0 h         0 h
+ Mar 22       25450       81440     55990   68.8%         0 h         0 h  emergencia
+ Mie 23       22440       71808     49368   68.8%         0 h         0 h  emergencia
+ Jue 24       26850       85920     59070   68.8%         0 h         0 h  emergencia
+ Vie 25       29965       95888     65923   68.8%         0 h         0 h  emergencia
+ Sab 26       28960       92672     63712   68.8%         0 h         0 h  emergencia
+ Dom 27       35968      115096     79128   68.8%         0 h         0 h
+
+Dia mas caro: Lun 21 ($36715)
+Hora mas cara de la semana: Lun 21 a las 18 h ($2732, precio 1093 COP/kWh)
+Precio de bolsa mas alto: Mie 23 a las 18 h (1612 COP/kWh)
+
+Energia con gestor: 345.0 kWh | sin gestor: 1104.0 kWh
+Costo semanal con gestor: $206348 (promedio diario $29478)
+Costo semanal sin gestor: $660312
+Ahorro semanal:           $453964 (68.8 %)
+Proyeccion ahorro mensual: $1815858 (x4 semanas)
+Fallas de lectura en la semana: 7
+
+Dias con las horas minimas cumplidas:
+  Aire acondicionado    0 de 7 dias (minimo 8 h)
+  Calentador de agua    0 de 7 dias (minimo 3 h)
+
+Presione Enter para continuar...
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 0
+Hasta luego.

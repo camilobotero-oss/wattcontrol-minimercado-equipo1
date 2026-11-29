@@ -1,0 +1,26 @@
+===== WattControl v3 =====
+Nombre del negocio: 
+  No puede estar vacio.
+Nombre del negocio: ab
+  Debe tener minimo 3 letras.
+Nombre del negocio: minimercado
+  La primera letra debe ser mayuscula.
+Nombre del negocio: Minimercado El Ahorro
+Nombre del responsable: Ca
+  Debe tener minimo 3 letras.
+Nombre del responsable: Camilo Botero
+Minimercado El Ahorro | responsable: Camilo Botero | potencia contratada: 7.0 kW
+  Refrigeradores (2.5 kW, critica)
+  Aire acondicionado (3.5 kW, aplazable)
+  Calentador de agua (2.0 kW, aplazable)
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 0
+Hasta luego.

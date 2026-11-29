@@ -1,0 +1,79 @@
+===== WattControl v3 =====
+Nombre del negocio: Minimercado El Ahorro
+Nombre del responsable: Camilo Botero
+Minimercado El Ahorro | responsable: Camilo Botero | potencia contratada: 7.0 kW
+  Refrigeradores (2.5 kW, critica)
+  Aire acondicionado (3.5 kW, aplazable)
+  Calentador de agua (2.0 kW, aplazable)
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 3
+Dia (1 = Lun 21 ... 7 = Dom 27) (1 a 7): 9
+  Valor invalido.
+Dia (1 = Lun 21 ... 7 = Dom 27) (1 a 7): 1
+Dia Lun 21
+ Hora  Precio  Refrigerad  Aire acond  Calentador    kW   Costo
+    0     398          ON         off          ON   4.5    1791  ALERTA potencia: apaga Aire acondicionado
+    1     398          ON         off          ON   4.5    1791  ALERTA potencia: apaga Aire acondicionado
+    2     461          ON         off          ON   4.5    2074  ALERTA potencia: apaga Aire acondicionado
+    3     502          ON          ON         off   6.0    3012  turno: cede Calentador de agua
+    4     502          ON          ON         off   6.0    3012  turno: cede Calentador de agua
+    5     511          ON          ON         off   6.0    3066  turno: cede Calentador de agua
+    6     511          ON          ON         off   6.0    3066  turno: cede Calentador de agua
+    7     502          ON          ON         off   6.0    3012  turno: cede Calentador de agua
+    8     511          ON          ON         off   6.0    3066  turno: cede Calentador de agua
+    9     502          ON          ON         off   6.0    3012  turno: cede Calentador de agua
+   10     511          ON          ON         off   6.0    3066  turno: cede Calentador de agua
+   11     565          ON         off          ON   4.5    2542  ALERTA potencia: apaga Aire acondicionado
+   12      --  falla de lectura: solo la carga critica
+   13     565          ON         off          ON   4.5    2542  ALERTA potencia: apaga Aire acondicionado
+   14     596          ON         off          ON   4.5    2682  ALERTA potencia: apaga Aire acondicionado
+   15     596          ON         off          ON   4.5    2682  ALERTA potencia: apaga Aire acondicionado
+   16     753          ON         off          ON   4.5    3388  ALERTA potencia: apaga Aire acondicionado
+   17     753          ON         off          ON   4.5    3388  ALERTA potencia: apaga Aire acondicionado
+   18    1093          ON         off         off   2.5    2732
+   19    1093          ON         off         off   2.5    2732
+   20     884          ON         off         off   2.5    2210
+   21     753          ON         off          ON   4.5    3388  ALERTA potencia: apaga Aire acondicionado
+   22     596          ON         off          ON   4.5    2682  ALERTA potencia: apaga Aire acondicionado
+   23     565          ON         off          ON   4.5    2542  ALERTA potencia: apaga Aire acondicionado
+
+Presione Enter para continuar...
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 4
+Minimercado El Ahorro - Lun 21
+Horas simuladas: 24 de 24 | fallas: 1 | alertas de potencia: 12 | turnos cedidos: 8
+  Refrigeradores         24 h    60.0 kWh
+  Aire acondicionado      8 h    28.0 kWh
+  Calentador de agua     12 h    24.0 kWh
+Costo con gestor: $64895
+Costo sin gestor: $117488
+Ahorro: $52593 (44.8 %)
+
+Presione Enter para continuar...
+
+===== WattControl v3 - Minimercado =====
+1. Ingresar lectura manual (hora, precio, embalses)
+2. Evaluar decision de cada carga
+3. Simular un dia de la semana real
+4. Ver resumen del ultimo dia
+5. Simular la semana real
+6. Ver reporte semanal
+0. Salir
+Opcion: 0
+Hasta luego.
